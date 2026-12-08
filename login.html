@@ -1,0 +1,51 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div>
+        <h1>Login Page</h1>
+        <input type="email" name="username" id="username" placeholder="Email">
+        <small class="error"></small>
+        <input type="password" name="password" id="password" placeholder="password">
+        <small class="error"></small>
+        <button onclick="login1()">Login</button>
+
+        <a href="./signup.html">signup</a>
+    </div>
+    <script type="text/javascript" src="./login.js"></script>
+</body>
+</html>
+---
+
+🛒 No frameworks. No libraries. Just HTML, CSS and JavaScript.
+
+I built a mini e-commerce store with plain web technologies: no React, no Bootstrap, no jQuery. I wanted to understand how things work under the hood before moving to frameworks.
+
+HTML sets up the structure: the navbar, a sidebar of filters, the product grid, and <dialog> popups for the cart and product details.
+
+CSS handles the layout and styling: product cards, the filter sidebar, and the login and signup pages, all written by hand.
+
+JavaScript runs everything else:
+🔐 Sign up and log in, with regex validation and accounts saved in localStorage
+📦 Loads products live from the Fake Store API using fetch and async/await
+🔎 Filters by category, gender and price (with a range slider)
+📄 Splits products across pages, built from scratch
+🛍️ Has a cart with a live item count
+
+What I learned:
+• How to change the page directly from JavaScript (DOM manipulation)
+• Handling clicks, input and form submits myself, without a framework doing it for me
+• Using array methods like filter, slice and find to control what's shown on screen
+• Why frameworks exist, now that I've done it all by hand 😅
+
+Next: save the cart between visits, add search, and then rebuild it in React to compare.
+
+Feedback is welcome! 🙌
+
+#JavaScript #HTML #CSS #VanillaJS #WebDevelopment #Frontend #LearningInPublic #100DaysOfCode
+
+---
